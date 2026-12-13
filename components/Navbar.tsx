@@ -111,9 +111,9 @@ export function Navbar() {
                 </Link>
               ))}
             </nav>
-            
-            {/* Toegevoegde container voor de knoppen in het mobiele menu */}
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', marginTop: '1.5rem' }}>
+
+            {/* Alleen de Aanmelden-knop in het mobiele menu */}
+            <div style={{ display: "flex", flexDirection: "column", gap: "1rem", marginTop: "1.5rem" }}>
               <TrackedLink
                 href="https://kraamzorgtgoudenwiegje.mijngeboortezorg.nl/"
                 event="care_request_click"
@@ -122,16 +122,6 @@ export function Navbar() {
                 onNavigate={() => setOpen(false)}
               >
                 Aanmelden <ArrowUpRight aria-hidden="true" size={18} />
-              </TrackedLink>
-              
-              <TrackedLink 
-                href="/contact" 
-                event="care_request_click" 
-                eventLabel="Mobiel menu" 
-                className="button" 
-                onNavigate={() => setOpen(false)}
-              >
-                Kraamzorg aanvragen<ArrowUpRight aria-hidden="true" size={18} />
               </TrackedLink>
             </div>
 
