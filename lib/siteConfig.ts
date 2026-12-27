@@ -8,7 +8,6 @@ export const siteConfig = {
   phoneInternational: "+31628983982",
   email: "info@kraamzorgtgoudenwiegje.nl",
   kvk: "93546890",
-  formspree: "https://formspree.io/f/xdeevbjl",
   gtm: "GTM-5LTMFZQX",
   ga4: "G-9V0C2JMFQ2",
 };
