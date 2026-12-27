@@ -128,8 +128,9 @@ export default function PrivacyPage() {
             <p>
               Voor het functioneren en beveiligen van de website en het
               contactformulier worden externe dienstverleners gebruikt,
-              waaronder Resend voor e-mailverwerking en Upstash voor technische
-              spambeveiliging. Met deze dienstverleners worden, waar vereist,
+              waaronder Resend voor e-mailverwerking, Upstash voor technische
+              spambeveiliging en Vercel voor hosting en de technische werking
+              van de website. Met deze dienstverleners worden, waar vereist,
               passende afspraken over de verwerking van persoonsgegevens
               gemaakt.
             </p>
